@@ -1,0 +1,86 @@
+/* TAG SELECTOR */
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: #1F3E76;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* CLASS SELECTOR */
+.certificate {
+    background: #ffffff;
+    width: 850px;
+    padding: 5px 60px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+    border: 8px solid #d4af37;
+}
+
+/* TAG SELECTOR */
+h1 {
+    margin: 0;
+    font-size: 40px;
+    color: #1e3c72;
+}
+
+/* CLASS SELECTOR */
+.presented {
+    margin-top: 10px;
+    font-size: 18px;
+    letter-spacing: 2px;
+    color: gray;
+}
+
+/* CLASS SELECTOR */
+.name {
+    margin: 20px 0;
+    font-size: 36px;
+    color: #d4af37;
+}
+
+/* CLASS SELECTOR */
+.images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    margin: 25px 0;
+}
+
+/* CLASS SELECTOR */
+.student {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 6px solid #1e3c72;
+    object-fit: cover;
+}
+
+/* CLASS SELECTOR */
+.trophy {
+    width: 130px;
+}
+
+/* TAG SELECTOR */
+p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #444;
+}
+
+/* CLASS SELECTOR */
+.description {
+    margin-top: 20px;
+    padding: 0 40px;
+}
+
+/* CLASS SELECTOR */
+.footer {
+    margin-top: 30px;
+    font-weight: bold;
+    color: #1e3c72;
+}

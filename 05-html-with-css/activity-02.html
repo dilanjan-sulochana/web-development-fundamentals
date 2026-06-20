@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Selectors Test</title>
+
+  <style>
+    /* WRITE YOUR CSS ANSWERS HERE */
+.intro{color:blue;}
+body{
+background:light-gray;}
+#mainTitle{
+font-size:32px;}
+.btn:hover{background:green;}
+p{
+color:orange;}
+ul.menu>li{
+color:brown;
+}
+.section{font-style:italic;}
+.intro{font-style:italic;}
+.subitem{color:purple;}
+   
+
+  </style>
+</head>
+<body>
+
+  <h1 id="mainTitle">CSS Selectors Practice</h1>
+
+  <p class="intro">This is an introduction paragraph.</p>
+
+  <div class="container">
+
+    <h2 class="section">Menu</h2>
+
+    <ul class="menu">
+      <li class="item">Home</li>
+      <li class="item">About</li>
+      <li class="item">
+        Services
+        <ul>
+          <li class="subitem">Web</li>
+          <li class="subitem">Mobile</li>
+        </ul>
+      </li>
+    </ul>
+
+    <p data-type="note">This is a note paragraph.</p>
+
+    <button class="btn">Click Me</button>
+
+  </div>
+
+</body>
+</html>
