@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html>
+
+<head><title>RSVP</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+<style>
+	
+body{
+	background-size:cover;
+	background-attachment:fixed;
+	background-repeat: no-repeat;
+}
+
+        /* --- Navigation --- */
+		
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+			padding: 20px 2% ;
+            z-index: 1000;
+            background: rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(10px);
+            transition: 0.4s ease;
+			color:white;
+			justify-content:space-between;
+			font-family:'Poppins', sans-serif;
+        }
+
+        nav.scrolled {
+            background: rgba(255, 255, 255, 0.98);
+            padding: 15px 8%;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--white);
+            text-decoration: none;
+			margin-left:60px;
+        }
+
+        nav.scrolled .logo, nav.scrolled .nav-links a {
+            color: var(--text-dark);
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+			margin-right:130px;
+			
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--white);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            position: relative;
+            padding-bottom: 5px;
+        }
+
+        /* Menu Underline Animation */
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--gold);
+            transition: 0.4s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+/* Section */
+section {
+    padding: 80px 20px;
+}
+.container{
+	box-sizing:border-box;
+	width: 55%;
+	height: 780px;
+    margin: 1% auto 0%;
+    padding: 30px 60px 30px;
+	box-shadow: 2px 15px 30px rgba(0,0,0,0.5);
+	border-radius:6%;
+	backdrop-filter: blur(10px);
+}
+
+.section-title{
+	font-family: 'Playfair Display', serif;
+	font-size:280%;
+	font-weight:900;
+	color:#e4ce85;
+	text-align:center;	
+	margin:10px;
+	
+}
+
+.rsvp-subtitle {
+    font:80px 'Helvetica';
+	text-align: center;
+    font-size: 108%;
+    color: #fdfaf7;
+    margin-bottom: 40px;
+}
+
+.rsvp-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+.select-title{
+	font-family:'Poppins', sans-serif;
+	margin-left:3px;
+	color:
+}
+.form-dropdown {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ffb6c1;
+  border-radius: 8px;      
+  background-color: white;
+  font-size: 16px;
+  color: #555;
+  cursor: pointer;
+  
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+
+}
+
+.ddown-options {
+	width: 100%;
+	padding: 12px 15px;
+	border: 1px solid #ffb6c1;
+	border-radius: 8px;
+	
+}
+
+.form-group {
+    margin-bottom: 25px;
+	
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #FFC4C4;
+    border-radius: 8px;
+    font-family: 'Helvetica' ;
+    font-size: 16px;
+    transition: border-color 0.4s ease;
+	box-shadow: 2px 15px 30px rgba(0,0,0,0.5);
+	background-color:transparent;
+	color:#fdfaf7;
+	
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #e4ce85;
+}
+.form-group input::placeholder,
+.form-group textarea::placeholder
+ {
+	color:#FFF4AE;
+}
+.form-group select option{
+	color:black;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 15px;
+    background: #f16f4f;
+    color: #FFF5E4;
+    border: none;
+    border-radius: 8px;
+	font-size:110%;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-family: 'Helvetica' ;
+}
+
+.btn-submit:hover {
+    background: #e4ce85;
+}
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 60px;
+    background: #fff;
+    border-top: 1px solid #eee;
+    font-size: 14px;
+    color: #777;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .rsvp-card {
+        padding: 30px 20px;
+    }
+
+    .section-title {
+        font-size: 32px;
+    }
+}
+
+</style>
+</head>
+
+
+ <!-- RSVP Section -->
+ 
+<body background="pexels-eduardo199o9-178988127-35353588.jpg">
+
+    <nav id="navbar">
+        <a href="#" class="logo"> -Jack_💝_Rose-</a>
+        <ul class="nav-links">
+            <li><a href="homapage.html">Home</a></li>
+            <li><a href="Story and Gallery.html">Our Story</a></li>
+            <li><a href="schedule.html">Schedule of Evants</a></li>
+            <li><a href="Travel and acco.html">Travels and Accomondation</a></li>
+            <li><a href="RSVP.html">RSVP</a></li>
+        </ul>
+    </nav>
+
+<section>
+        <div class="container">
+            <div class="title"><h2 class="section-title">RSVP</h2></div>
+            <p class="rsvp-subtitle">Please respond by May 1st, 2026</p>
+            <form class="rsvp-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Full Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+				<label class="select-title"for="category">Will you be attending?</label>
+                <div class="form-group">
+                    <select required>
+                        <option value="yes">Joyfully Accepts</option>
+                        <option value="no">Regretfully Declines</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <input type="number" placeholder="Number of Guests" min="1" max="5">
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Dietary Restrictions or Special Requests" rows="4"></textarea>
+                </div>
+                <input type="submit" value="Submit RSVP" class="btn-submit">
+				
+            </form>
+        </div>
+</section>
+<footer>
+    <p><strong>Wedding Website Team</strong></p>
+    <p>&copy; 2026 Our Wedding Project. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

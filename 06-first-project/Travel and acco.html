@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel & Accommodation | Alex & Sam</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --white: #ffffff;
+            --bg-cream: #fdfaf7;
+            --text-dark: #2d2d2d;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-cream);
+            color: var(--text-dark);
+            line-height: 1.8;
+        }
+		
+        /* --- Navigation --- */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            z-index: 1000;
+            background: rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(10px);
+            transition: 0.4s ease;
+        }
+
+        nav.scrolled {
+            background: rgba(255, 255, 255, 0.98);
+            padding: 15px 8%;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--white);
+            text-decoration: none;
+        }
+
+        nav.scrolled .logo, nav.scrolled .nav-links a {
+            color: var(--text-dark);
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--white);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            position: relative;
+            padding-bottom: 5px;
+        }
+
+        /* Menu Underline Animation */
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--gold);
+            transition: 0.4s;
+
+        }
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .travel-hero {
+            height: 50vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .travel-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 8vw, 4rem);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: -50px auto 100px;
+            padding: 0 20px;
+            position: relative;
+        }
+
+        /* Info Cards */
+        .travel-card {
+            background: white;
+            padding: 50px;
+            border-radius: 8px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+            margin-bottom: 40px;
+        }
+
+        .section-tag {
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            margin-bottom: 25px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .hotel-box {
+            border: 1px solid #eee;
+            padding: 25px;
+            border-left: 4px solid var(--gold);
+        }
+
+        .code-badge {
+            display: inline-block;
+            background: #fdf2d5;
+            padding: 5px 15px;
+            border-radius: 4px;
+            font-weight: 600;
+            margin-top: 10px;
+            font-size: 0.9rem;
+        }
+
+        /* Buttons */
+        .back-btn {
+			margin-top:80px;
+            position: fixed;
+            top: 30px;
+            left: 30px;
+            background: white;
+            color: var(--text-dark);
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            z-index: 100;
+        }
+
+        ul { list-style: none; }
+        ul li { margin-bottom: 15px; position: relative; padding-left: 20px; }
+        ul li::before { content: "•"; color: var(--gold); position: absolute; left: 0; font-weight: bold; }
+
+        @media (max-width: 768px) {
+            .travel-card { padding: 30px 20px; }
+        }
+    </style>
+</head>
+<body>
+	    <nav id="navbar">
+        <a href="#" class="logo"> -Jack_💝_Rose-</a>
+        <ul class="nav-links">
+            <li><a href="homapage.html">Home</a></li>
+            <li><a href="Story and Gallery.html">Our Story</a></li>
+            <li><a href="schedule.html">Schedule of Evants</a></li>
+            <li><a href="Travel and acco.html">Travels and Accomondation</a></li>
+            <li><a href="RSVP.html">RSVP</a></li>
+        </ul>
+    </nav>
+
+    <a href="homapage.html" class="back-btn">← Back to Home</a>
+
+    <header class="travel-hero">
+        <h1>Travel & Stay</h1>
+    </header>
+
+    <div class="container">
+        
+        <div class="travel-card">
+            <span class="section-tag">Accommodation</span>
+            <h2>Hotel Blocks</h2>
+            <p>We want you to be as comfortable as possible. We have reserved room blocks at the following locations:</p>
+            
+            <div class="grid">
+                <div class="hotel-box">
+                    <h4>The Lighthouse Hotel</h4>
+                    <p>Luxury seaside stay where the reception will be held.</p>
+                    <p><strong>Deadline:</strong> August 15, 2026</p>
+                    <div class="code-badge">Code: ALEXSAM26</div>
+                </div>
+                <div class="hotel-box">
+                    <h4>Galle Fort Heritage Villa</h4>
+                    <p>A charming boutique hotel within the historic fort walls.</p>
+                    <p><strong>Deadline:</strong> August 1, 2026</p>
+                    <div class="code-badge">Code: WEDDINGSTAY</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="travel-card">
+            <span class="section-tag">Logistics</span>
+            <h2>Getting There</h2>
+            <div class="grid">
+                <div>
+                    <h4>Airports Nearby</h4>
+                    <p>Bandaranaike International Airport (CMB) is the main entry point, located about 2 hours from Galle.</p>
+                </div>
+                <div>
+                    <h4>Shuttle Service</h4>
+                    <p>A private shuttle will run between the Lighthouse Hotel and the airport on Friday and Monday mornings.</p>
+                </div>
+                <div>
+                    <h4>Parking</h4>
+                    <p>Free valet parking is available at the venue for all guests arriving by personal vehicle.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="travel-card">
+            <span class="section-tag">Explore</span>
+            <h2>Things to Do</h2>
+            <p>If you're arriving early or staying late, here are some of our favorite local spots:</p>
+            <div class="grid">
+                <ul>
+                    <li><strong>Galle Fort Walk:</strong> A sunset walk around the ramparts is a must-do experience.</li>
+                    <li><strong>Unawatuna Beach:</strong> Just 15 minutes away for world-class swimming and diving.</li>
+                </ul>
+                <ul>
+                    <li><strong>The Tuna & The Crab:</strong> Our favorite restaurant for fresh local seafood.</li>
+                    <li><strong>Tea Plantation Tour:</strong> Visit the Handunugoda Tea Estate for a unique tour.</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+<footer style="background-color:#f8f8f8; padding:20px 0; text-align:center; font-family:Arial, sans-serif; border-top:1px solid #ddd;">
+    <div class="container">
+        <p style="margin:5px 0; font-weight:bold; font-size:16px;">
+            Wedding Website Team
+        </p>
+        <p style="margin:5px 0; font-size:14px; color:#555;">
+            &copy; 2026 Our Wedding Project. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+
+</body>
+</html>

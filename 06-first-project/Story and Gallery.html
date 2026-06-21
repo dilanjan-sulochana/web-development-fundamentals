@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+</html>
+<head>
+<title>Our Story</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<style>
+
+body{
+margin: 0;
+padding: 0;
+overflow-x: hidden;
+background:#fafafa;
+font-family: 'Montserrat', sans-serif;
+}
+
+        /* --- Navigation --- */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 2%;
+            z-index: 1000;
+            background: rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(10px);
+            transition: 0.4s ease;
+			color:white;
+        }
+
+        nav.scrolled {
+            background: rgba(255, 255, 255, 0.98);
+            padding: 15px 8%;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--white);
+            text-decoration: none;
+			margin-left:60px;
+        }
+
+        nav.scrolled .logo, nav.scrolled .nav-links a {
+            color: var(--text-dark);
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+			margin-right:130px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--white);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            position: relative;
+            padding-bottom: 5px;
+        }
+
+        /* Menu Underline Animation */
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--gold);
+            transition: 0.4s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+
+.hero{
+height:90vh;
+background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1500&q=80');
+background-size: cover;
+background-position: center 35%;
+text-align: center;
+justify-content: center;
+align-items: center;
+color:white;
+display: flex;
+flex-direction:column;
+align-items: center;
+}
+
+.Head1{font-family: 'Dancing Script', cursive;
+font-size: 80px;
+color: white;
+margin-bottom:20px;
+margin-top:80px;
+}
+
+.Para01{
+color:white;
+font-size:25px;
+font-style:italic;
+margin-top:0px;
+}
+
+.story-content {
+max-width: 1000px;
+margin: 80px auto;
+padding: 20px;
+}
+
+.Head2 {
+text-align: center;
+font-family: 'Playfair Display', serif;
+font-size: 45px;
+margin-bottom: 60px;
+letter-spacing: 2px;
+color: #b38b6d;
+}
+
+.story-line {
+display: flex;
+align-items: center;
+margin-bottom: 100px;
+gap: 50px;
+}
+
+.story-line.reverse { flex-direction: row-reverse; }
+
+.image { flex: 1; }
+.image img{
+width: 100%;
+border-radius: 5px;
+box-shadow: 20px 20px 0px #f0e6dd;
+}
+.image{transition: transform 0.3s ease;}
+.image:hover{transform: translateY(-20px);}
+
+.Story{ flex: 1; padding: 20px; position: relative; }
+
+h3 {
+font-size: 2rem;
+margin-bottom: 10px;
+color: #b38b6d;
+font-family: 'Playfair Display', serif;
+}
+
+.date {
+color: #d4a373;
+font-weight: bold;
+margin-bottom: 15px;
+display: block;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+.describe{
+font-size:100px;
+font-style:bold;
+font-family: 'Dancing Script', cursive;
+}
+
+.love {
+display: flex;
+gap: 20px;
+margin: 60px 0;
+}
+
+.boxs {
+flex: 1;
+background: #fff;
+padding: 30px;
+border-radius: 10px;
+box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+border-bottom: 4px solid #b38b6d;
+transition: transform 0.3s ease;
+}
+.boxs:hover{transform: translateY(-20px);}
+
+.boxs h4 {
+color: #b38b6d;
+font-size: 40px;
+margin-bottom: 15px;
+}
+
+.table-content {
+margin: 80px auto;
+max-width: 800px;
+background: white;
+padding: 20px;
+border-radius: 10px;
+box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+transition: transform 0.3s ease;
+}
+
+.table-content:hover{transform: translateY(-20px);}
+
+.table-title{
+font-family:'Playfair Display', serif;
+color:#B38B6D;
+font-size:40px;
+text-align: center;
+margin-top:20px;
+margin-bottom:30px;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+transition: transform 0.3s ease;
+}
+
+table:hover{transform: translateY(-5px);}
+
+th, td {
+padding: 15px;
+text-align: center;
+font-size:20px;
+font-family:;
+border-radius:10px;
+border-bottom: 1px solid #eee;
+}
+
+th { background: #b38b6d; color: white; }
+
+.collage{
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+grid-template-rows: repeat(2, 250px);
+gap: 15px;
+max-width: 1100px;
+margin: 0 auto 200px;
+padding: 0 20px;
+}
+
+.g-title{
+font-family:'Playfair Display', serif;
+color:#B38B6D;
+font-size:40px;
+text-align: center;
+margin-top:20px;
+margin-bottom:30px;
+}
+
+.box img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+filter: grayscale(20%);
+transition: 0.4s;
+border-radius: 12px;
+}
+
+.box img:hover { filter: grayscale(0%); transform: scale(1.02); }
+
+.a { grid-column: 1 / 3; }
+.c { grid-row: 1 / 3; grid-column: 4 / 5; }
+.e { grid-column: 2 / 4; }
+
+footer {
+background-color: #f0e6dd;
+padding: 60px;
+text-align: center;
+color: #b38b6d;
+}
+
+h5{font-size: 5rem;
+font-weight: bold;
+color: #F0E6DD;
+position: absolute;
+top: -40px;
+left: 0;
+z-index: -1;
+}
+
+</style>
+
+</head>
+<body>
+    <nav id="navbar">
+        <a href="#" class="logo"> -Jack_💝_Rose-</a>
+        <ul class="nav-links">
+            <li><a href="homapage.html">Home</a></li>
+            <li><a href="Story and Gallery.html">Our Story</a></li>
+            <li><a href="schedule.html">Schedule of Evants</a></li>
+            <li><a href="Travel and acco.html">Travels and Accomondation</a></li>
+            <li><a href="RSVP.html">RSVP</a></li>
+        </ul>
+    </nav>
+
+<div class="hero">
+<h1 class="Head1">The Story Of Us</h1>
+<P class="Para01">From the most beautiful pages of our memory book...</p>
+</div>
+
+<section class="story-content">
+<h2 class="Head2">Our Cherished Memories</h2>
+
+<div class="story-line">
+<div class="image">
+<img src="pexels-cottonbro-4861347.jpg" alt="First meet">
+</div>
+
+<div class="Story">
+<h5>01</h5>
+<h3>Our First Meeting</h3>
+<span class="date">12nd Of July 2025</span>
+<p>Our paths first crossed in the university library. That day truly ignited the most beautiful chapter of my life. The radiance that entered my world with that encounter is simply ineffable.</p>
+</div>
+</div>
+
+<div class="story-line reverse">
+<div class="image">
+<img src="pexels-cottonbro-4861347.jpg" alt="First Journey">
+</div>
+
+<div class="Story">
+<h5>02</h5>
+<h3>Our First Journey Together</h3>
+<span class="date">20th Of July 2025</span>
+<p>That evening stroll on the beach remains etched in our hearts forever. It was a day of deep connection and beautiful conversations—a day we will treasure for a lifetime.</p>
+</div>
+</div>
+
+<div class="story-line">
+<div class="image">
+<img src="pexels-bethany-ferr-5184422.jpg" alt="Propose day">
+</div>
+
+<div class="Story">
+<h5>03</h5>
+<h3>The Proposal</h3>
+<span class="date">04th Of September 2025</span>
+<p>Under the warm glow of the golden sun, surrounded by the beauty of nature, he asked me the most beautiful question of my life. With a heart full of joy, I whispered 'Yes.' That sun-kissed moment will be etched in my heart forever.</p>
+</div>
+</div>
+
+<div class="story-line reverse">
+<div class="image">
+<img src="pexels-jonathanborba-19132634.jpg" alt="Special day">
+</div>
+
+<div class="Story">
+<h5>04</h5>
+<h3>Beginning Our Forever</h3>
+<p class="date">18th Of November 2025</p>
+<p>We are excited to start our new life together. We invite you to join us on our big day and bless our union as we walk hand in hand into the future.</p>
+</div>
+</div>
+
+<div class="love">
+<div class="boxs">
+<h4 class="describe">Through His Eyes...</h4>
+<p>She is the most precious gift life has ever given me. Her smile has a way of lighting up my entire world.</p>
+</div>
+
+<div class="boxs">
+<h4 class="describe">Through Her Eyes...</h4>
+<p>He is my pillar of strength and my greatest source of courage. More than anything, he is my best friend who holds my hand through every moment of our life.</p>
+</div>
+</div>
+
+</section>
+
+<div class="table-content">
+<h2 class="table-title">Fun Facts About Us</h2>
+<table>
+<tr>
+<th>Description</th>
+<th>He</th>
+<th>She</th>
+</tr>
+<tr>
+<td>Favourite Food</td>
+<td>Rice</td>
+<td>Junk Food 🤭</td>
+</tr>
+<tr>
+<td>Favourite Hobby</td>
+<td>Cricket</td>
+<td>Reading</td>
+</tr>
+ <tr>
+<td>Mostly Talk</td>
+<td>-</td>
+<td>She 🌸</td>
+</tr>
+</table>
+</div>
+
+<section class="gallery">
+<h2 class="g-title">Gallery Of Our Love</h2>
+<div class="collage">
+<div class="box a"><img src="pexels-eduardo199o9-178988127-35353588.jpg"></div>
+<div class="box b"><img src="pexels-alexander-mass-748453803-19816938.jpg"></div>
+<div class="box c"><img src="pexels-jose-ortega-688144040-31290070.jpg"></div>
+<div class="box d"><img src="pexels-studio-ozlem-194178296-18175803.jpg"></div>
+<div class="box e"><img src="pexels-thisisjooh-35143289.jpg"></div>
+<div class="box f"><img src="pexels-photography-maghradze-ph-1659410-31953144.jpg"></div>
+<div class="box g"><img src="pexels-alaxmatias-20873010.jpg"></div>
+<div class="box h"><img src="pexels-thisisjooh-33197899.jpg"></div>
+<div class="box j"><img src="pexels-amineispir-27236447.jpg"></div>
+<div class="box k"><img src="pexels-ruya-fotograf-2155811622-33911387.jpg"></div>
+<div class="box l"><img src="pexels-emma-bauso-1183828-2253842.jpg"></div>
+<div class="box m"><img src="pexels-alaxmatias-20873017.jpg"></div>
+<div class="box n"><img src="pexels-bikareantalya-31688042.jpg"></div>
+
+</div>
+</section>
+
+<footer style="background-color:#f8f8f8; padding:20px 0; text-align:center; font-family:Arial, sans-serif; border-top:1px solid #ddd;">
+    <div class="container">
+        <p style="margin:5px 0; font-weight:bold; font-size:16px;">
+            Wedding Website Team
+        </p>
+        <p style="margin:5px 0; font-size:14px; color:#555;">
+            &copy; 2026 Our Wedding Project. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+
+</body>
+</html>
